@@ -1,3 +1,4 @@
 {
-  "solidity.compileUsingRemoteVersion": "v0.8.39+commit.ce47f2c8"
+  "solidity.compileUsingRemoteVersion": "v0.8.39+commit.ce47f2c8",
+  "solidity.formatter": "forge"
 }
