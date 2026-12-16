@@ -11,7 +11,7 @@ contract MusoTokenScript is Script {
     function run() external returns (MusoToken token) {
         vm.startBroadcast();
         (, address deployer,) = vm.readCallers();
-        address holder = vm.envOr("MSO_HOLDER", deployer);
+        address holder = vm.envOr("MUSO_HOLDER", deployer);
 
         token = new MusoToken(holder);
         vm.stopBroadcast();
