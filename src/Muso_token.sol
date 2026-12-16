@@ -12,7 +12,7 @@ contract MusoToken is ERC20, ERC20Burnable, ERC20Permit, ERC20Votes {
     uint256 public constant INIT_SUPPLY = 100_000e18;
 
     /// @notice メモ付き送金のときだけ、通常の Transfer イベントに加えて出る
-    event Memo(address indexed from, address indexed to, uint256 value, string memo);
+    event Memo(address indexed from, address indexed to, uint256 value, bytes32 indexed ref, string memo);
 
     constructor(address holder) ERC20(unicode"無双コイン", "MSO") ERC20Permit(unicode"無双コイン") {
         _mint(holder, INIT_SUPPLY);
@@ -20,9 +20,9 @@ contract MusoToken is ERC20, ERC20Burnable, ERC20Permit, ERC20Votes {
 
     /// @notice メモ付きで送金する (例: "ランチ代", "order:42")
     /// @dev メモはチェーン上に永久に公開される
-    function transferWithMemo(address to, uint256 value, string calldata memo) external returns (bool) {
+    function transferWithMemo(address to, uint256 value, bytes32 ref, string calldata memo) external returns (bool) {
         _transfer(msg.sender, to, value);
-        emit Memo(msg.sender, to, value, memo);
+        emit Memo(msg.sender, to, value, ref, memo);
         return true;
     }
 
