@@ -3,7 +3,7 @@
 ## 概要
 無双トークンはPolygon上で動いているトークンである。
 
-![無双トークン](assets/muso_coin.png)
+![無双トークン](assets/muso_token.png)
 
 ## 機能
 無双トークンは以下のような機能を有している。
