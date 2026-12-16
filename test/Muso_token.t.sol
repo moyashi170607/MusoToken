@@ -202,8 +202,8 @@ contract MusoTokenTest is Test {
     // デプロイスクリプト
     // ---------------------------------------------------------------
 
-    function test_DeployScriptSendsSupplyToMsoHolder() public {
-        vm.setEnv("MSO_HOLDER", vm.toString(alice));
+    function test_DeployScriptSendsSupplyToMusoHolder() public {
+        vm.setEnv("MUSO_HOLDER", vm.toString(alice));
 
         MusoToken deployed = new MusoTokenScript().run();
 
