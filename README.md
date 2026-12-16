@@ -24,3 +24,7 @@
 無双トークンを通じて発生したトラブル、損失に関して当方は一切責任を負いません。
 あらかじめご了承ください
 
+## LICENSE
+ソースコードは[MIT License](LICENSE)
+
+`assets/` 以下の画像は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)
