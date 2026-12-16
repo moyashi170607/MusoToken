@@ -28,3 +28,5 @@
 ソースコードは[MIT License](LICENSE)
 
 `assets/` 以下の画像は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)
+
+`muso_token.png` 作成：こつ子 (KotukoHumibana)
