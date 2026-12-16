@@ -3,6 +3,10 @@
 ## 概要
 無双トークンはPolygon上で動いているトークンである。
 
+MetaMaskへの追加はこちらから
+
+https://moyashi170607.github.io/MusoToken/
+
 ![無双トークン](assets/muso_token.png)
 
 ## 機能
