@@ -14,7 +14,7 @@ contract MusoToken is ERC20, ERC20Burnable, ERC20Permit, ERC20Votes {
     /// @notice メモ付き送金のときだけ、通常の Transfer イベントに加えて出る
     event Memo(address indexed from, address indexed to, uint256 value, bytes32 indexed ref, string memo);
 
-    constructor(address holder) ERC20(unicode"無双コイン", "MSO") ERC20Permit(unicode"無双コイン") {
+    constructor(address holder) ERC20(unicode"無双トークン", "MUSO") ERC20Permit(unicode"無双トークン") {
         _mint(holder, INIT_SUPPLY);
     }
 

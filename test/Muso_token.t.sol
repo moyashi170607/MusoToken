@@ -28,8 +28,8 @@ contract MusoTokenTest is Test {
     // ---------------------------------------------------------------
 
     function test_Metadata() public view {
-        assertEq(token.name(), unicode"無双コイン");
-        assertEq(token.symbol(), "MSO");
+        assertEq(token.name(), unicode"無双トークン");
+        assertEq(token.symbol(), "MUSO");
         assertEq(token.decimals(), 18);
     }
 
@@ -166,7 +166,7 @@ contract MusoTokenTest is Test {
 
         assertEq(token.getVotes(alice), supply);
         assertEq(token.getVotes(holder), 0);
-        assertEq(token.balanceOf(alice), 0); // 投票力だけ移り、コインは移らない
+        assertEq(token.balanceOf(alice), 0); // 投票力だけ移り、トークンは移らない
     }
 
     function test_TransferMovesVotes() public {
@@ -183,7 +183,7 @@ contract MusoTokenTest is Test {
     }
 
     /// 投票コントラクトで「投票開始時点の残高」を使うための仕組み。
-    /// 投票後にコインを他人へ送っても、過去の投票力は変わらない。
+    /// 投票後にトークンを他人へ送っても、過去の投票力は変わらない。
     function test_PastVotesAreSnapshotted() public {
         vm.prank(holder);
         token.delegate(holder);
