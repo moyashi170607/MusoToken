@@ -16,3 +16,5 @@ out/
 .env
 .env.*
 !.env.example
+
+memo.md
