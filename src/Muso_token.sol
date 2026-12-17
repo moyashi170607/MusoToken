@@ -11,7 +11,7 @@ import {Nonces} from "@openzeppelin/contracts/utils/Nonces.sol";
 contract MusoToken is ERC20, ERC20Burnable, ERC20Permit, ERC20Votes {
     uint256 public constant INIT_SUPPLY = 100_000e18;
 
-    string public constant GENESIS_MESSAGE = "he Labs 17/Dec/2026 Students on brink of second Q&A wipeout by MUSO"
+    string public constant GENESIS_MESSAGE = "The Labs 17/Dec/2026 Students on brink of second Q&A wipeout by MUSO"
 
     /// @notice メモ付き送金のときだけ、通常の Transfer イベントに加えて出る
     event Memo(address indexed from, address indexed to, uint256 value, bytes32 indexed ref, string memo);
