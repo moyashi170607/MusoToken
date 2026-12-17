@@ -8,7 +8,7 @@ const CHAINS = {
         chainId: "0x89", // 137
         chainName: "Polygon Mainnet",
         nativeCurrency: { name: "POL", symbol: "POL", decimals: 18 },
-        rpcUrls: ["https://polygon-rpc.com"],
+        rpcUrls: ["https://polygon-bor-rpc.publicnode.com"],
         blockExplorerUrls: ["https://polygonscan.com"],
     }
 }
@@ -27,7 +27,7 @@ const TOKEN = {
 const IS_MOBILE = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent)
     || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent)); // iPadOS は Mac を名乗る
 
-const METAMASK_DEEPLINK = `https://metamask.app.link/dapp/${location.host}${location.pathname}${location.search}`;
+const METAMASK_DEEPLINK = `https://link.metamask.io/dapp/${location.host}${location.pathname}${location.search}`;
 
 
 
