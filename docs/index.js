@@ -1,7 +1,7 @@
 let add_button = document.getElementById("add_button");
 let status_p = document.getElementById("status_p")
 
-const TOKEN_ADDRESS = "0x0000000000000000000000000000000000000000";
+const TOKEN_ADDRESS = "0x8bA043Fd14c7B59E01746D65c11a31B62F5A09F8";
 
 const CHAINS = {
     polygon: {
