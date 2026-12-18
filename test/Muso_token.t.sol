@@ -139,7 +139,7 @@ contract MusoTokenTest is Test {
 
     function test_RevertWhen_PermitExpired() public {
         (address owner, uint256 ownerKey) = makeAddrAndKey("owner");
-        uint256 deadline = block.timestamp + 1 hours;
+        uint256 deadline = vm.getBlockTimestamp() + 1 hours;
         (uint8 v, bytes32 r, bytes32 s) = _signPermit(ownerKey, owner, alice, 10e18, 0, deadline);
 
         vm.warp(deadline + 1);
@@ -187,12 +187,12 @@ contract MusoTokenTest is Test {
     function test_PastVotesAreSnapshotted() public {
         vm.prank(holder);
         token.delegate(holder);
-        uint256 snapshot = block.number;
+        uint256 snapshot = vm.getBlockNumber();
 
-        vm.roll(block.number + 1);
+        vm.roll(vm.getBlockNumber() + 1);
         vm.prank(holder);
         token.transfer(alice, 500e18);
-        vm.roll(block.number + 1);
+        vm.roll(vm.getBlockNumber() + 1);
 
         assertEq(token.getPastVotes(holder, snapshot), supply);
         assertEq(token.getVotes(holder), supply - 500e18);
